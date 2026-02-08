@@ -1,0 +1,6 @@
+from algosdk import account, mnemonic
+
+#Generate a new account
+private_key,address=account.generate_account () 
+
+print ("Your new Algorand address:", address) 
